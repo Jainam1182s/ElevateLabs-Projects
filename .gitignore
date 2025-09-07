@@ -1,0 +1,14 @@
+# Virtual environment
+WebLogAnalyzer/venv/
+WebVulnerabilityScanner/venv/
+
+# Python cache
+WebLogAnalyzer/__pycache__/
+WebLogAnalyzer/*.pyc
+WebVulnerabilityScanner/__pycache__/
+WebVulnerabilityScanner/*.pyc
+
+# Uploaded data
+WebLogAnalyzer/data/uploaded_log.log
+WebVulnerabilityScanner/.idea/
+WebVulnerabilityScanner/.vscode/
